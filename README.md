@@ -1,54 +1,62 @@
-# 《孙悟空大战二郎神》30 秒 3D 动作短片混合流水线
+# 雪中雪 · 3D 机械八音盒 (Snow Globe 3D Mechanical Music Box)
 
-面向 **RTX 5060 (8GB 显存) + 本地 ComfyUI (Z-Image + 混元3D) + Blender 4.2+ EEVEE Next** 的实战项目骨架与自动化脚本集。
+集 **音频-机芯音钉映射算法 + Blender 5.1 Cycles AO 烘焙 + Three.js 交互式 H5 3D 音乐水晶盒** 于一体的完整开源项目。
+
+> 核心体验：在浏览器中旋转、上弦、更换真实 30 音阶八音盒机芯，观察音筒上的黄铜音钉实时拨动钢制音梳、驱动调速风轮与水晶球内的小动物雪景。
+
+---
+
+## 核心特性
+
+1. **音频到 30 音阶机械机芯映射 (`scripts/audio_to_musicbox.py`)**
+   - 参考真实 Sankyo 30 音阶（`F3–F6`）音梳物理规格，通过 STFT 对数频带滤波器组 + 频谱通量（Spectral Flux）起音检测 + BPM 节拍估计，将 WAV/MP3 音频映射为音筒柱面音钉坐标。
+   - 严格遵循八音盒机械约束：单音齿最小重击间隔保护、同时拨齿扭矩上限（≤ 4 音），防止物理卡齿。
+2. **Blender 5.1 机芯建模、Cycles 烘焙与 GLB 导出 (`scripts/bake_music_box_assets.py`)**
+   - 为胡桃木水晶球底座雕刻正面弧形**黄铜玻璃透视橱窗**与右侧**径向 3D 发条钥匙**。
+   - 构建 30 音阶机芯（铸件基板、发条盒、传动齿轮组、空气阻尼调速风轮、带低音配重块的 30 根独立命名钢制音齿），通过 Cycles 烘焙 Ambient Occlusion 贴图并导出轻量化 `.glb`。
+   - 按每首 BGM 的音钉映射 JSON 分别烘焙带真实 3D 黄铜音钉的音筒模型。
+3. **H5 Three.js 交互与声光引擎 (`h5_music_box/`)**
+   - **自定义 GLSL 光效 + 省电开关**：水晶球菲涅尔彩虹边缘光、木屋/路灯暖光体积光晕、梦幻星尘 Bokeh 粒子，支持顶部一键「✨ 光效: 开/关」节省 GPU 与电量。
+   - **仪式感上发条**：
+     - **桌面端**：类游戏开保险箱黄铜刻度转盘（鼠标画圆拖拽 / 滚轮 / `D` 键），支持直接拖拽 3D 发条钥匙，每 `15°` 触发棘轮咔哒反馈；
+     - **移动端**：`DeviceOrientation` 手腕旋拧上弦 + 震动反馈、`DeviceMotion` 轻摇唤起漫天飞雪。
+   - **八音盒声学与拟音引擎**：随发条张力升调的棘轮声、满弦止挡闷响、换芯卡扣声、运转时的齿轮底板「沙沙」声，以及高通金属共振滤波 + 30 音梳实时拨弦合成。
+   - **换芯与实时制芯**：内置 4 首预烘焙机芯卡带（切换时镜头推入橱窗滑出换芯），同时支持**上传本地 MP3/WAV** 在浏览器端实时 FFT 制芯。
 
 ---
 
 ## 目录结构
 
 ```text
-3dSunvsErlang/
-├── assets/
-│   ├── characters/     # 模之屋 / Sketchfab 下载的悟空、二郎神带绑定成品模型 (.fbx / .glb / .pmx)
-│   ├── props_ai/       # 本地 Z-Image → 混元3D 生成的补充硬表面道具 (.glb / .obj)
-│   ├── env_vdb/        # 体积云 VDB 文件（控制在 3-5 个低精度 VDB）
-│   ├── hdri/           # Poly Haven 风暴云层 HDRI (.exr / .hdr)
-│   └── animations/     # Mixamo 下载的武打/飞行/受击动作 (.fbx)
-├── scenes/             # Blender 工程文件 (.blend) 与物理缓存
-├── renders/            # 分镜头输出图像序列（建议先出 PNG 序列再合成 MP4）
-├── scripts/            # Blender Python (bpy) 自动化脚本
-│   ├── blender_asset_prep.py       # 资产导入、归一化(1.8m)、AI模型减面、低模碰撞代理生成
-│   ├── blender_physics_vfx.py      # 披风布料、雉鸡翎软体/骨骼、天眼驱动器+几何节点电弧、碎石刚体
-│   └── blender_render_pipeline.py  # EEVEE Next 4.2+ 光追/体积配置、合成器辉光、多机位分镜批渲染
-└── docs/
-    ├── storyboard_30s.md           # 30 秒（720 帧 @ 24fps）4 镜头分镜与 NLA 动作规划
-    └── prompts_comfyui.md          # 本地 ComfyUI (Z-Image + 混元3D) 提示词与防爆显存指南
+├── h5_music_box/                 # Vite + Three.js H5 交互应用
+│   ├── index.html
+│   ├── package.json
+│   ├── public/
+│   │   ├── audio/                # 4 首轻量 M4A 背景音乐
+│   │   ├── models/               # Blender 烘焙导出的舞台与机芯 GLB
+│   │   └── movements/            # 30 音阶音钉映射 JSON 与 manifest
+│   └── src/
+│       ├── main.js               # Three.js 主场景、动画循环与换芯逻辑
+│       ├── shaders.js            # GLSL 菲涅尔、暖光光晕、星尘粒子着色器
+│       ├── windingRig.js         # 桌面保险箱转盘 + 移动端陀螺仪/摇晃体感
+│       ├── soundEngine.js        # 机械拟音 + 八音盒声学滤波与实时音梳合成
+│       └── audioAnalyzer.js      # 浏览器端实时 FFT 音频-音钉映射器
+├── scripts/
+│   ├── audio_to_musicbox.py      # Python 音频分析与 30 音阶音钉映射脚本
+│   ├── bake_music_box_assets.py  # Blender 5.1 机芯烘焙与 GLB 导出脚本
+│   ├── build_snow_globe_scene.py # 水晶球雪景 Blender 场景构建脚本
+│   └── render_snow_globe.py      # 10-bit HLG HDR 视频离线渲染脚本
+└── README.md
 ```
 
 ---
 
-## 核心管线与 8GB 显存避坑规范
+## 快速启动 H5 音乐盒
 
-1. **显存错峰调度（RTX 5060 8GB）**：
-   - **阶段 A**：只开本地 ComfyUI，集中用 `Z-Image → 混元3D` 批量生成所有缺失的硬表面道具（三尖两刃刀、凤翅紫金冠、金箍棒端箍等），导出 `.glb` 到 `assets/props_ai/` 后**彻底关闭 ComfyUI**释放显存。
-   - **阶段 B**：只开 Blender 4.2+，执行组装、物理烘焙与 EEVEE Next 渲染。
-2. **角色与 Mixamo 动作复用**：
-   - 从模之屋 / Sketchfab 获取悟空与二郎神带骨骼模型后，若骨骼命名与 Mixamo 不一致，使用 **Rokoko Studio Live (免费插件)** 或 **Auto-Rig Pro** 将 `assets/animations/*.fbx` 的动作重定向到角色骨骼，再用 **NLA Editor** 拼接 4 个镜头的动作过渡。
-3. **物理模拟铁律**：
-   - **严禁**对 混元3D 导出的三角面网格直接加 Cloth/SoftBody。
-   - 使用 `scripts/blender_asset_prep.py` 生成极简胶囊碰撞代理（Collision Proxy），隐藏渲染并开启碰撞，披风解算速度可提升 10 倍且不穿模。
-   - 所有模型导入后必须统一缩放到真实人体比例（1.8m）并执行 `Apply Scale`。
-4. **渲染策略**：
-   - 使用 **Blender 4.2+ EEVEE Next**，开启 Raytracing（屏幕空间全局光照+反射）和轻量化 Volumetrics（体积步长 0.2m-0.5m 兼顾云海质感与 8GB 显存稳定）。
-   - 720 帧（30s @ 24fps）务必按镜头输出 PNG 序列到 `renders/shot_01/` ~ `renders/shot_04/`，防止中途断电/崩溃前功尽弃。
-
----
-
-## 快速使用脚本
-
-在 Blender 的 `Scripting` 工作区打开对应 `.py` 文件运行，或在命令行无头模式运行：
-
-```powershell
-# 示例：用 Blender 命令行批量初始化分镜与 EEVEE Next 渲染参数
-blender scenes/main_battle.blend --background --python scripts/blender_render_pipeline.py -- --shot all --preview
+```bash
+cd h5_music_box
+npm install
+npm run dev
 ```
+
+浏览器打开 `http://localhost:5173` 即可体验。
