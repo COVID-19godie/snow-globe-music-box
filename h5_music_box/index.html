@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>雪中雪 · 3D 机械八音盒</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene-canvas"></canvas>
+
+      <!-- Loading Overlay -->
+      <div id="loading-overlay">
+        <div class="loader-card">
+          <div class="spinner"></div>
+          <p id="loading-text">正在装配 30 音阶八音盒机芯…</p>
+        </div>
+      </div>
+
+      <!-- Top HUD -->
+      <header class="hud-top">
+        <div class="brand-card">
+          <div class="brand-title">雪中雪 · 3D 机械八音盒</div>
+          <div class="movement-meta">
+            <span class="badge-brass" id="active-movement-title">冬夜八音盒</span>
+            <span class="meta-detail" id="active-movement-stats">30音梳 · 210 音钉</span>
+          </div>
+        </div>
+
+        <div class="camera-pills">
+          <button class="pill active" data-cam="overview">全景</button>
+          <button class="pill" data-cam="mechanism">机芯特写</button>
+          <button class="pill" data-cam="globe">雪景动物</button>
+          <span class="pill-sep"></span>
+          <button class="pill active" id="shader-toggle" title="关闭 Shader 光效可节省 GPU 与电量">✨ 光效: 开</button>
+          <button class="pill active" id="audio-mode-btn" title="切换八音盒共振 / 纯音梳 / 原曲混响">🎼 音色: 八音盒</button>
+        </div>
+      </header>
+
+      <!-- Wind-up Safe Dial & Mobile Sensor HUD -->
+      <aside class="windup-panel">
+        <div class="tension-header">
+          <span>发条储能</span>
+          <strong id="tension-pct">0%</strong>
+        </div>
+        <div class="tension-bar-bg">
+          <div class="tension-bar-fill" id="tension-bar"></div>
+        </div>
+
+        <!-- Ceremonial Safe-Cracking Brass Dial -->
+        <div class="safe-dial" id="safe-dial" title="顺时针画圆拖拽 / 滚轮 / D 键上发条">
+          <div class="dial-ticks"></div>
+          <div class="dial-knob" id="safe-knob">
+            <div class="dial-notch"></div>
+          </div>
+          <div class="dial-center-label">转盘上弦</div>
+        </div>
+
+        <button id="sensor-btn" class="sensor-btn" style="display: none;">📱 开启体感上发条</button>
+        <button id="wind-btn" class="wind-btn" title="也可直接按住或拖拽 3D 金色发条钥匙">
+          <span class="wind-icon">🔑</span>
+          <span>按住快速上弦</span>
+        </button>
+        <div class="wind-hint" id="wind-hint">顺时针划圆 / 滚轮 / D 键拧动转盘，或拖拽 3D 发条钥匙</div>
+      </aside>
+
+      <!-- Bottom Movement Swap Tray -->
+      <footer class="movement-tray-wrap">
+        <div class="tray-header">
+          <span>更换音乐盒机芯 (BGM)</span>
+          <label class="upload-btn">
+            <input type="file" id="audio-upload" accept="audio/*" hidden />
+            + 上传音频实时制芯
+          </label>
+        </div>
+        <div class="movement-tray" id="movement-tray"></div>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

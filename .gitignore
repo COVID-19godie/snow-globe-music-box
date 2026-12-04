@@ -1,0 +1,21 @@
+# Large raw assets, Blender scenes, and offline video renders (exceed GitHub 100MB limit)
+assets/
+scenes/*.blend
+scenes/*.blend1
+renders/
+
+# Node / Vite
+h5_music_box/node_modules/
+h5_music_box/dist/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/

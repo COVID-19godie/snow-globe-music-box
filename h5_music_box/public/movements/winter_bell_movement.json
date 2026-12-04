@@ -1,0 +1,1551 @@
+{
+  "id": "winter_bell",
+  "title": "冬夜八音盒",
+  "subtitle": "Snow Within Snow · 30-Note Cylinder",
+  "duration": 25.972,
+  "bpm": 147.7,
+  "num_teeth": 30,
+  "midi_notes": [
+    53,
+    55,
+    57,
+    59,
+    60,
+    62,
+    64,
+    65,
+    67,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89
+  ],
+  "note_names": [
+    "F3",
+    "G3",
+    "A3",
+    "B3",
+    "C4",
+    "D4",
+    "E4",
+    "F4",
+    "G4",
+    "A4",
+    "A#4",
+    "B4",
+    "C5",
+    "C#5",
+    "D5",
+    "D#5",
+    "E5",
+    "F5",
+    "F#5",
+    "G5",
+    "G#5",
+    "A5",
+    "A#5",
+    "B5",
+    "C6",
+    "C#6",
+    "D6",
+    "D#6",
+    "E6",
+    "F6"
+  ],
+  "cylinder_radius": 0.22,
+  "cylinder_length": 0.72,
+  "pin_height": 0.018,
+  "pin_radius": 0.0055,
+  "pin_count": 210,
+  "audio_url": "audio/winter_bell.m4a",
+  "glb_url": "models/movement_winter_bell.glb",
+  "pins": [
+    {
+      "tooth": 1,
+      "col": 9,
+      "angle_rad": 0.17671,
+      "time_sec": 0.7304,
+      "strength": 0.031
+    },
+    {
+      "tooth": 1,
+      "col": 13,
+      "angle_rad": 0.25525,
+      "time_sec": 1.0551,
+      "strength": 0.03
+    },
+    {
+      "tooth": 4,
+      "col": 13,
+      "angle_rad": 0.25525,
+      "time_sec": 1.0551,
+      "strength": 0.035
+    },
+    {
+      "tooth": 11,
+      "col": 13,
+      "angle_rad": 0.25525,
+      "time_sec": 1.0551,
+      "strength": 0.03
+    },
+    {
+      "tooth": 3,
+      "col": 14,
+      "angle_rad": 0.27489,
+      "time_sec": 1.1363,
+      "strength": 0.055
+    },
+    {
+      "tooth": 19,
+      "col": 17,
+      "angle_rad": 0.33379,
+      "time_sec": 1.3797,
+      "strength": 0.026
+    },
+    {
+      "tooth": 11,
+      "col": 19,
+      "angle_rad": 0.37306,
+      "time_sec": 1.5421,
+      "strength": 0.083
+    },
+    {
+      "tooth": 9,
+      "col": 22,
+      "angle_rad": 0.43197,
+      "time_sec": 1.7855,
+      "strength": 0.038
+    },
+    {
+      "tooth": 10,
+      "col": 22,
+      "angle_rad": 0.43197,
+      "time_sec": 1.7855,
+      "strength": 0.1
+    },
+    {
+      "tooth": 11,
+      "col": 24,
+      "angle_rad": 0.47124,
+      "time_sec": 1.9479,
+      "strength": 0.029
+    },
+    {
+      "tooth": 10,
+      "col": 27,
+      "angle_rad": 0.53014,
+      "time_sec": 2.1913,
+      "strength": 0.036
+    },
+    {
+      "tooth": 11,
+      "col": 30,
+      "angle_rad": 0.58905,
+      "time_sec": 2.4348,
+      "strength": 0.05
+    },
+    {
+      "tooth": 10,
+      "col": 31,
+      "angle_rad": 0.60868,
+      "time_sec": 2.516,
+      "strength": 0.041
+    },
+    {
+      "tooth": 8,
+      "col": 39,
+      "angle_rad": 0.76576,
+      "time_sec": 3.1653,
+      "strength": 0.069
+    },
+    {
+      "tooth": 19,
+      "col": 43,
+      "angle_rad": 0.8443,
+      "time_sec": 3.4899,
+      "strength": 0.063
+    },
+    {
+      "tooth": 18,
+      "col": 48,
+      "angle_rad": 0.94248,
+      "time_sec": 3.8957,
+      "strength": 0.026
+    },
+    {
+      "tooth": 16,
+      "col": 52,
+      "angle_rad": 1.02102,
+      "time_sec": 4.2204,
+      "strength": 0.057
+    },
+    {
+      "tooth": 16,
+      "col": 56,
+      "angle_rad": 1.09956,
+      "time_sec": 4.545,
+      "strength": 0.04
+    },
+    {
+      "tooth": 18,
+      "col": 57,
+      "angle_rad": 1.11919,
+      "time_sec": 4.6262,
+      "strength": 0.037
+    },
+    {
+      "tooth": 22,
+      "col": 61,
+      "angle_rad": 1.19773,
+      "time_sec": 4.9508,
+      "strength": 0.035
+    },
+    {
+      "tooth": 14,
+      "col": 65,
+      "angle_rad": 1.27627,
+      "time_sec": 5.2755,
+      "strength": 0.025
+    },
+    {
+      "tooth": 18,
+      "col": 72,
+      "angle_rad": 1.41372,
+      "time_sec": 5.8436,
+      "strength": 0.038
+    },
+    {
+      "tooth": 19,
+      "col": 74,
+      "angle_rad": 1.45299,
+      "time_sec": 6.0059,
+      "strength": 0.027
+    },
+    {
+      "tooth": 16,
+      "col": 75,
+      "angle_rad": 1.47262,
+      "time_sec": 6.0871,
+      "strength": 0.033
+    },
+    {
+      "tooth": 11,
+      "col": 76,
+      "angle_rad": 1.49226,
+      "time_sec": 6.1682,
+      "strength": 0.038
+    },
+    {
+      "tooth": 9,
+      "col": 78,
+      "angle_rad": 1.53153,
+      "time_sec": 6.3306,
+      "strength": 0.03
+    },
+    {
+      "tooth": 12,
+      "col": 78,
+      "angle_rad": 1.53153,
+      "time_sec": 6.3306,
+      "strength": 0.077
+    },
+    {
+      "tooth": 13,
+      "col": 78,
+      "angle_rad": 1.53153,
+      "time_sec": 6.3306,
+      "strength": 0.087
+    },
+    {
+      "tooth": 16,
+      "col": 79,
+      "angle_rad": 1.55116,
+      "time_sec": 6.4117,
+      "strength": 0.044
+    },
+    {
+      "tooth": 14,
+      "col": 80,
+      "angle_rad": 1.5708,
+      "time_sec": 6.4929,
+      "strength": 0.032
+    },
+    {
+      "tooth": 15,
+      "col": 80,
+      "angle_rad": 1.5708,
+      "time_sec": 6.4929,
+      "strength": 0.046
+    },
+    {
+      "tooth": 21,
+      "col": 80,
+      "angle_rad": 1.5708,
+      "time_sec": 6.4929,
+      "strength": 0.026
+    },
+    {
+      "tooth": 12,
+      "col": 82,
+      "angle_rad": 1.61007,
+      "time_sec": 6.6552,
+      "strength": 0.032
+    },
+    {
+      "tooth": 13,
+      "col": 82,
+      "angle_rad": 1.61007,
+      "time_sec": 6.6552,
+      "strength": 0.051
+    },
+    {
+      "tooth": 19,
+      "col": 82,
+      "angle_rad": 1.61007,
+      "time_sec": 6.6552,
+      "strength": 0.049
+    },
+    {
+      "tooth": 16,
+      "col": 86,
+      "angle_rad": 1.68861,
+      "time_sec": 6.9798,
+      "strength": 0.039
+    },
+    {
+      "tooth": 19,
+      "col": 86,
+      "angle_rad": 1.68861,
+      "time_sec": 6.9798,
+      "strength": 0.029
+    },
+    {
+      "tooth": 17,
+      "col": 87,
+      "angle_rad": 1.70824,
+      "time_sec": 7.061,
+      "strength": 0.034
+    },
+    {
+      "tooth": 18,
+      "col": 87,
+      "angle_rad": 1.70824,
+      "time_sec": 7.061,
+      "strength": 0.134
+    },
+    {
+      "tooth": 22,
+      "col": 87,
+      "angle_rad": 1.70824,
+      "time_sec": 7.061,
+      "strength": 0.132
+    },
+    {
+      "tooth": 23,
+      "col": 87,
+      "angle_rad": 1.70824,
+      "time_sec": 7.061,
+      "strength": 0.043
+    },
+    {
+      "tooth": 3,
+      "col": 88,
+      "angle_rad": 1.72788,
+      "time_sec": 7.1422,
+      "strength": 0.055
+    },
+    {
+      "tooth": 14,
+      "col": 88,
+      "angle_rad": 1.72788,
+      "time_sec": 7.1422,
+      "strength": 0.035
+    },
+    {
+      "tooth": 0,
+      "col": 89,
+      "angle_rad": 1.74751,
+      "time_sec": 7.2233,
+      "strength": 0.031
+    },
+    {
+      "tooth": 1,
+      "col": 89,
+      "angle_rad": 1.74751,
+      "time_sec": 7.2233,
+      "strength": 0.03
+    },
+    {
+      "tooth": 2,
+      "col": 92,
+      "angle_rad": 1.80642,
+      "time_sec": 7.4668,
+      "strength": 0.042
+    },
+    {
+      "tooth": 6,
+      "col": 92,
+      "angle_rad": 1.80642,
+      "time_sec": 7.4668,
+      "strength": 0.061
+    },
+    {
+      "tooth": 7,
+      "col": 92,
+      "angle_rad": 1.80642,
+      "time_sec": 7.4668,
+      "strength": 0.038
+    },
+    {
+      "tooth": 11,
+      "col": 92,
+      "angle_rad": 1.80642,
+      "time_sec": 7.4668,
+      "strength": 0.032
+    },
+    {
+      "tooth": 0,
+      "col": 93,
+      "angle_rad": 1.82605,
+      "time_sec": 7.548,
+      "strength": 0.052
+    },
+    {
+      "tooth": 3,
+      "col": 94,
+      "angle_rad": 1.84569,
+      "time_sec": 7.6291,
+      "strength": 0.056
+    },
+    {
+      "tooth": 18,
+      "col": 96,
+      "angle_rad": 1.88496,
+      "time_sec": 7.7915,
+      "strength": 0.028
+    },
+    {
+      "tooth": 3,
+      "col": 98,
+      "angle_rad": 1.92423,
+      "time_sec": 7.9538,
+      "strength": 0.032
+    },
+    {
+      "tooth": 0,
+      "col": 99,
+      "angle_rad": 1.94386,
+      "time_sec": 8.0349,
+      "strength": 0.039
+    },
+    {
+      "tooth": 2,
+      "col": 99,
+      "angle_rad": 1.94386,
+      "time_sec": 8.0349,
+      "strength": 0.044
+    },
+    {
+      "tooth": 6,
+      "col": 101,
+      "angle_rad": 1.98313,
+      "time_sec": 8.1973,
+      "strength": 0.049
+    },
+    {
+      "tooth": 7,
+      "col": 102,
+      "angle_rad": 2.00277,
+      "time_sec": 8.2784,
+      "strength": 0.03
+    },
+    {
+      "tooth": 0,
+      "col": 105,
+      "angle_rad": 2.06167,
+      "time_sec": 8.5219,
+      "strength": 0.03
+    },
+    {
+      "tooth": 2,
+      "col": 105,
+      "angle_rad": 2.06167,
+      "time_sec": 8.5219,
+      "strength": 0.047
+    },
+    {
+      "tooth": 5,
+      "col": 105,
+      "angle_rad": 2.06167,
+      "time_sec": 8.5219,
+      "strength": 0.047
+    },
+    {
+      "tooth": 6,
+      "col": 105,
+      "angle_rad": 2.06167,
+      "time_sec": 8.5219,
+      "strength": 0.15
+    },
+    {
+      "tooth": 7,
+      "col": 107,
+      "angle_rad": 2.10094,
+      "time_sec": 8.6842,
+      "strength": 0.063
+    },
+    {
+      "tooth": 7,
+      "col": 111,
+      "angle_rad": 2.17948,
+      "time_sec": 9.0089,
+      "strength": 0.026
+    },
+    {
+      "tooth": 2,
+      "col": 112,
+      "angle_rad": 2.19911,
+      "time_sec": 9.09,
+      "strength": 0.044
+    },
+    {
+      "tooth": 19,
+      "col": 118,
+      "angle_rad": 2.31692,
+      "time_sec": 9.577,
+      "strength": 0.139
+    },
+    {
+      "tooth": 18,
+      "col": 119,
+      "angle_rad": 2.33656,
+      "time_sec": 9.6582,
+      "strength": 0.039
+    },
+    {
+      "tooth": 20,
+      "col": 119,
+      "angle_rad": 2.33656,
+      "time_sec": 9.6582,
+      "strength": 0.077
+    },
+    {
+      "tooth": 19,
+      "col": 122,
+      "angle_rad": 2.39546,
+      "time_sec": 9.9016,
+      "strength": 0.09
+    },
+    {
+      "tooth": 21,
+      "col": 124,
+      "angle_rad": 2.43473,
+      "time_sec": 10.064,
+      "strength": 0.09
+    },
+    {
+      "tooth": 22,
+      "col": 124,
+      "angle_rad": 2.43473,
+      "time_sec": 10.064,
+      "strength": 0.046
+    },
+    {
+      "tooth": 19,
+      "col": 129,
+      "angle_rad": 2.53291,
+      "time_sec": 10.4698,
+      "strength": 0.07
+    },
+    {
+      "tooth": 20,
+      "col": 129,
+      "angle_rad": 2.53291,
+      "time_sec": 10.4698,
+      "strength": 0.035
+    },
+    {
+      "tooth": 19,
+      "col": 135,
+      "angle_rad": 2.65072,
+      "time_sec": 10.9567,
+      "strength": 0.031
+    },
+    {
+      "tooth": 1,
+      "col": 157,
+      "angle_rad": 3.08269,
+      "time_sec": 12.7423,
+      "strength": 0.053
+    },
+    {
+      "tooth": 5,
+      "col": 158,
+      "angle_rad": 3.10232,
+      "time_sec": 12.8234,
+      "strength": 0.099
+    },
+    {
+      "tooth": 6,
+      "col": 158,
+      "angle_rad": 3.10232,
+      "time_sec": 12.8234,
+      "strength": 0.031
+    },
+    {
+      "tooth": 2,
+      "col": 160,
+      "angle_rad": 3.14159,
+      "time_sec": 12.9858,
+      "strength": 0.047
+    },
+    {
+      "tooth": 4,
+      "col": 160,
+      "angle_rad": 3.14159,
+      "time_sec": 12.9858,
+      "strength": 0.03
+    },
+    {
+      "tooth": 0,
+      "col": 161,
+      "angle_rad": 3.16123,
+      "time_sec": 13.0669,
+      "strength": 0.03
+    },
+    {
+      "tooth": 1,
+      "col": 161,
+      "angle_rad": 3.16123,
+      "time_sec": 13.0669,
+      "strength": 0.111
+    },
+    {
+      "tooth": 7,
+      "col": 161,
+      "angle_rad": 3.16123,
+      "time_sec": 13.0669,
+      "strength": 0.028
+    },
+    {
+      "tooth": 5,
+      "col": 162,
+      "angle_rad": 3.18086,
+      "time_sec": 13.1481,
+      "strength": 0.167
+    },
+    {
+      "tooth": 2,
+      "col": 164,
+      "angle_rad": 3.22013,
+      "time_sec": 13.3104,
+      "strength": 0.074
+    },
+    {
+      "tooth": 6,
+      "col": 164,
+      "angle_rad": 3.22013,
+      "time_sec": 13.3104,
+      "strength": 0.125
+    },
+    {
+      "tooth": 7,
+      "col": 165,
+      "angle_rad": 3.23977,
+      "time_sec": 13.3916,
+      "strength": 0.094
+    },
+    {
+      "tooth": 0,
+      "col": 166,
+      "angle_rad": 3.2594,
+      "time_sec": 13.4727,
+      "strength": 0.057
+    },
+    {
+      "tooth": 3,
+      "col": 166,
+      "angle_rad": 3.2594,
+      "time_sec": 13.4727,
+      "strength": 0.036
+    },
+    {
+      "tooth": 4,
+      "col": 166,
+      "angle_rad": 3.2594,
+      "time_sec": 13.4727,
+      "strength": 0.068
+    },
+    {
+      "tooth": 5,
+      "col": 167,
+      "angle_rad": 3.27904,
+      "time_sec": 13.5539,
+      "strength": 0.517
+    },
+    {
+      "tooth": 13,
+      "col": 167,
+      "angle_rad": 3.27904,
+      "time_sec": 13.5539,
+      "strength": 0.026
+    },
+    {
+      "tooth": 1,
+      "col": 168,
+      "angle_rad": 3.29867,
+      "time_sec": 13.635,
+      "strength": 0.145
+    },
+    {
+      "tooth": 2,
+      "col": 168,
+      "angle_rad": 3.29867,
+      "time_sec": 13.635,
+      "strength": 0.055
+    },
+    {
+      "tooth": 6,
+      "col": 169,
+      "angle_rad": 3.31831,
+      "time_sec": 13.7162,
+      "strength": 0.108
+    },
+    {
+      "tooth": 16,
+      "col": 169,
+      "angle_rad": 3.31831,
+      "time_sec": 13.7162,
+      "strength": 0.03
+    },
+    {
+      "tooth": 0,
+      "col": 170,
+      "angle_rad": 3.33794,
+      "time_sec": 13.7974,
+      "strength": 0.087
+    },
+    {
+      "tooth": 8,
+      "col": 170,
+      "angle_rad": 3.33794,
+      "time_sec": 13.7974,
+      "strength": 0.029
+    },
+    {
+      "tooth": 3,
+      "col": 172,
+      "angle_rad": 3.37721,
+      "time_sec": 13.9597,
+      "strength": 0.203
+    },
+    {
+      "tooth": 4,
+      "col": 172,
+      "angle_rad": 3.37721,
+      "time_sec": 13.9597,
+      "strength": 0.367
+    },
+    {
+      "tooth": 13,
+      "col": 172,
+      "angle_rad": 3.37721,
+      "time_sec": 13.9597,
+      "strength": 0.066
+    },
+    {
+      "tooth": 15,
+      "col": 172,
+      "angle_rad": 3.37721,
+      "time_sec": 13.9597,
+      "strength": 0.047
+    },
+    {
+      "tooth": 5,
+      "col": 173,
+      "angle_rad": 3.39685,
+      "time_sec": 14.0409,
+      "strength": 0.327
+    },
+    {
+      "tooth": 6,
+      "col": 173,
+      "angle_rad": 3.39685,
+      "time_sec": 14.0409,
+      "strength": 0.105
+    },
+    {
+      "tooth": 7,
+      "col": 173,
+      "angle_rad": 3.39685,
+      "time_sec": 14.0409,
+      "strength": 0.103
+    },
+    {
+      "tooth": 14,
+      "col": 173,
+      "angle_rad": 3.39685,
+      "time_sec": 14.0409,
+      "strength": 0.033
+    },
+    {
+      "tooth": 1,
+      "col": 174,
+      "angle_rad": 3.41648,
+      "time_sec": 14.122,
+      "strength": 0.203
+    },
+    {
+      "tooth": 2,
+      "col": 174,
+      "angle_rad": 3.41648,
+      "time_sec": 14.122,
+      "strength": 0.167
+    },
+    {
+      "tooth": 16,
+      "col": 174,
+      "angle_rad": 3.41648,
+      "time_sec": 14.122,
+      "strength": 0.026
+    },
+    {
+      "tooth": 8,
+      "col": 175,
+      "angle_rad": 3.43612,
+      "time_sec": 14.2032,
+      "strength": 0.065
+    },
+    {
+      "tooth": 12,
+      "col": 175,
+      "angle_rad": 3.43612,
+      "time_sec": 14.2032,
+      "strength": 0.033
+    },
+    {
+      "tooth": 20,
+      "col": 175,
+      "angle_rad": 3.43612,
+      "time_sec": 14.2032,
+      "strength": 0.046
+    },
+    {
+      "tooth": 4,
+      "col": 176,
+      "angle_rad": 3.45575,
+      "time_sec": 14.2843,
+      "strength": 0.248
+    },
+    {
+      "tooth": 10,
+      "col": 176,
+      "angle_rad": 3.45575,
+      "time_sec": 14.2843,
+      "strength": 0.036
+    },
+    {
+      "tooth": 11,
+      "col": 176,
+      "angle_rad": 3.45575,
+      "time_sec": 14.2843,
+      "strength": 0.037
+    },
+    {
+      "tooth": 23,
+      "col": 176,
+      "angle_rad": 3.45575,
+      "time_sec": 14.2843,
+      "strength": 0.033
+    },
+    {
+      "tooth": 6,
+      "col": 177,
+      "angle_rad": 3.47539,
+      "time_sec": 14.3655,
+      "strength": 0.165
+    },
+    {
+      "tooth": 7,
+      "col": 177,
+      "angle_rad": 3.47539,
+      "time_sec": 14.3655,
+      "strength": 0.052
+    },
+    {
+      "tooth": 15,
+      "col": 177,
+      "angle_rad": 3.47539,
+      "time_sec": 14.3655,
+      "strength": 0.027
+    },
+    {
+      "tooth": 0,
+      "col": 178,
+      "angle_rad": 3.49502,
+      "time_sec": 14.4467,
+      "strength": 0.082
+    },
+    {
+      "tooth": 2,
+      "col": 178,
+      "angle_rad": 3.49502,
+      "time_sec": 14.4467,
+      "strength": 0.138
+    },
+    {
+      "tooth": 13,
+      "col": 178,
+      "angle_rad": 3.49502,
+      "time_sec": 14.4467,
+      "strength": 0.054
+    },
+    {
+      "tooth": 1,
+      "col": 179,
+      "angle_rad": 3.51466,
+      "time_sec": 14.5278,
+      "strength": 0.427
+    },
+    {
+      "tooth": 3,
+      "col": 179,
+      "angle_rad": 3.51466,
+      "time_sec": 14.5278,
+      "strength": 0.068
+    },
+    {
+      "tooth": 5,
+      "col": 180,
+      "angle_rad": 3.53429,
+      "time_sec": 14.609,
+      "strength": 0.614
+    },
+    {
+      "tooth": 8,
+      "col": 180,
+      "angle_rad": 3.53429,
+      "time_sec": 14.609,
+      "strength": 0.038
+    },
+    {
+      "tooth": 14,
+      "col": 180,
+      "angle_rad": 3.53429,
+      "time_sec": 14.609,
+      "strength": 0.072
+    },
+    {
+      "tooth": 4,
+      "col": 181,
+      "angle_rad": 3.55393,
+      "time_sec": 14.6901,
+      "strength": 0.36
+    },
+    {
+      "tooth": 15,
+      "col": 181,
+      "angle_rad": 3.55393,
+      "time_sec": 14.6901,
+      "strength": 0.147
+    },
+    {
+      "tooth": 16,
+      "col": 181,
+      "angle_rad": 3.55393,
+      "time_sec": 14.6901,
+      "strength": 0.068
+    },
+    {
+      "tooth": 0,
+      "col": 182,
+      "angle_rad": 3.57356,
+      "time_sec": 14.7713,
+      "strength": 0.208
+    },
+    {
+      "tooth": 2,
+      "col": 182,
+      "angle_rad": 3.57356,
+      "time_sec": 14.7713,
+      "strength": 0.709
+    },
+    {
+      "tooth": 6,
+      "col": 182,
+      "angle_rad": 3.57356,
+      "time_sec": 14.7713,
+      "strength": 0.052
+    },
+    {
+      "tooth": 11,
+      "col": 182,
+      "angle_rad": 3.57356,
+      "time_sec": 14.7713,
+      "strength": 0.042
+    },
+    {
+      "tooth": 1,
+      "col": 184,
+      "angle_rad": 3.61283,
+      "time_sec": 14.9336,
+      "strength": 0.788
+    },
+    {
+      "tooth": 3,
+      "col": 184,
+      "angle_rad": 3.61283,
+      "time_sec": 14.9336,
+      "strength": 1.0
+    },
+    {
+      "tooth": 0,
+      "col": 186,
+      "angle_rad": 3.6521,
+      "time_sec": 15.0959,
+      "strength": 0.202
+    },
+    {
+      "tooth": 2,
+      "col": 186,
+      "angle_rad": 3.6521,
+      "time_sec": 15.0959,
+      "strength": 0.45
+    },
+    {
+      "tooth": 4,
+      "col": 186,
+      "angle_rad": 3.6521,
+      "time_sec": 15.0959,
+      "strength": 0.152
+    },
+    {
+      "tooth": 6,
+      "col": 186,
+      "angle_rad": 3.6521,
+      "time_sec": 15.0959,
+      "strength": 0.071
+    },
+    {
+      "tooth": 5,
+      "col": 187,
+      "angle_rad": 3.67174,
+      "time_sec": 15.1771,
+      "strength": 0.302
+    },
+    {
+      "tooth": 1,
+      "col": 188,
+      "angle_rad": 3.69137,
+      "time_sec": 15.2583,
+      "strength": 0.945
+    },
+    {
+      "tooth": 10,
+      "col": 188,
+      "angle_rad": 3.69137,
+      "time_sec": 15.2583,
+      "strength": 0.028
+    },
+    {
+      "tooth": 15,
+      "col": 188,
+      "angle_rad": 3.69137,
+      "time_sec": 15.2583,
+      "strength": 0.035
+    },
+    {
+      "tooth": 7,
+      "col": 189,
+      "angle_rad": 3.71101,
+      "time_sec": 15.3394,
+      "strength": 0.029
+    },
+    {
+      "tooth": 18,
+      "col": 189,
+      "angle_rad": 3.71101,
+      "time_sec": 15.3394,
+      "strength": 0.026
+    },
+    {
+      "tooth": 3,
+      "col": 190,
+      "angle_rad": 3.73064,
+      "time_sec": 15.4206,
+      "strength": 0.291
+    },
+    {
+      "tooth": 4,
+      "col": 190,
+      "angle_rad": 3.73064,
+      "time_sec": 15.4206,
+      "strength": 0.089
+    },
+    {
+      "tooth": 6,
+      "col": 190,
+      "angle_rad": 3.73064,
+      "time_sec": 15.4206,
+      "strength": 0.067
+    },
+    {
+      "tooth": 14,
+      "col": 190,
+      "angle_rad": 3.73064,
+      "time_sec": 15.4206,
+      "strength": 0.026
+    },
+    {
+      "tooth": 0,
+      "col": 192,
+      "angle_rad": 3.76991,
+      "time_sec": 15.5829,
+      "strength": 0.056
+    },
+    {
+      "tooth": 1,
+      "col": 192,
+      "angle_rad": 3.76991,
+      "time_sec": 15.5829,
+      "strength": 0.202
+    },
+    {
+      "tooth": 2,
+      "col": 192,
+      "angle_rad": 3.76991,
+      "time_sec": 15.5829,
+      "strength": 0.383
+    },
+    {
+      "tooth": 5,
+      "col": 192,
+      "angle_rad": 3.76991,
+      "time_sec": 15.5829,
+      "strength": 0.161
+    },
+    {
+      "tooth": 3,
+      "col": 194,
+      "angle_rad": 3.80918,
+      "time_sec": 15.7452,
+      "strength": 0.072
+    },
+    {
+      "tooth": 14,
+      "col": 194,
+      "angle_rad": 3.80918,
+      "time_sec": 15.7452,
+      "strength": 0.026
+    },
+    {
+      "tooth": 4,
+      "col": 196,
+      "angle_rad": 3.84845,
+      "time_sec": 15.9076,
+      "strength": 0.038
+    },
+    {
+      "tooth": 2,
+      "col": 197,
+      "angle_rad": 3.86809,
+      "time_sec": 15.9887,
+      "strength": 0.144
+    },
+    {
+      "tooth": 5,
+      "col": 197,
+      "angle_rad": 3.86809,
+      "time_sec": 15.9887,
+      "strength": 0.096
+    },
+    {
+      "tooth": 14,
+      "col": 198,
+      "angle_rad": 3.88772,
+      "time_sec": 16.0699,
+      "strength": 0.04
+    },
+    {
+      "tooth": 1,
+      "col": 199,
+      "angle_rad": 3.90736,
+      "time_sec": 16.151,
+      "strength": 0.065
+    },
+    {
+      "tooth": 3,
+      "col": 199,
+      "angle_rad": 3.90736,
+      "time_sec": 16.151,
+      "strength": 0.034
+    },
+    {
+      "tooth": 4,
+      "col": 201,
+      "angle_rad": 3.94663,
+      "time_sec": 16.3134,
+      "strength": 0.026
+    },
+    {
+      "tooth": 2,
+      "col": 202,
+      "angle_rad": 3.96626,
+      "time_sec": 16.3945,
+      "strength": 0.091
+    },
+    {
+      "tooth": 5,
+      "col": 204,
+      "angle_rad": 4.00553,
+      "time_sec": 16.5568,
+      "strength": 0.087
+    },
+    {
+      "tooth": 3,
+      "col": 206,
+      "angle_rad": 4.0448,
+      "time_sec": 16.7192,
+      "strength": 0.31
+    },
+    {
+      "tooth": 4,
+      "col": 206,
+      "angle_rad": 4.0448,
+      "time_sec": 16.7192,
+      "strength": 0.142
+    },
+    {
+      "tooth": 14,
+      "col": 206,
+      "angle_rad": 4.0448,
+      "time_sec": 16.7192,
+      "strength": 0.026
+    },
+    {
+      "tooth": 2,
+      "col": 208,
+      "angle_rad": 4.08407,
+      "time_sec": 16.8815,
+      "strength": 0.183
+    },
+    {
+      "tooth": 1,
+      "col": 212,
+      "angle_rad": 4.16261,
+      "time_sec": 17.2061,
+      "strength": 0.048
+    },
+    {
+      "tooth": 2,
+      "col": 212,
+      "angle_rad": 4.16261,
+      "time_sec": 17.2061,
+      "strength": 0.183
+    },
+    {
+      "tooth": 5,
+      "col": 212,
+      "angle_rad": 4.16261,
+      "time_sec": 17.2061,
+      "strength": 0.049
+    },
+    {
+      "tooth": 3,
+      "col": 214,
+      "angle_rad": 4.20188,
+      "time_sec": 17.3685,
+      "strength": 0.183
+    },
+    {
+      "tooth": 4,
+      "col": 214,
+      "angle_rad": 4.20188,
+      "time_sec": 17.3685,
+      "strength": 0.049
+    },
+    {
+      "tooth": 1,
+      "col": 216,
+      "angle_rad": 4.24115,
+      "time_sec": 17.5308,
+      "strength": 0.029
+    },
+    {
+      "tooth": 2,
+      "col": 216,
+      "angle_rad": 4.24115,
+      "time_sec": 17.5308,
+      "strength": 0.114
+    },
+    {
+      "tooth": 5,
+      "col": 218,
+      "angle_rad": 4.28042,
+      "time_sec": 17.6931,
+      "strength": 0.028
+    },
+    {
+      "tooth": 1,
+      "col": 222,
+      "angle_rad": 4.35896,
+      "time_sec": 18.0177,
+      "strength": 0.026
+    },
+    {
+      "tooth": 2,
+      "col": 222,
+      "angle_rad": 4.35896,
+      "time_sec": 18.0177,
+      "strength": 0.155
+    },
+    {
+      "tooth": 3,
+      "col": 222,
+      "angle_rad": 4.35896,
+      "time_sec": 18.0177,
+      "strength": 0.028
+    },
+    {
+      "tooth": 6,
+      "col": 225,
+      "angle_rad": 4.41786,
+      "time_sec": 18.2612,
+      "strength": 0.051
+    },
+    {
+      "tooth": 2,
+      "col": 226,
+      "angle_rad": 4.4375,
+      "time_sec": 18.3424,
+      "strength": 0.346
+    },
+    {
+      "tooth": 7,
+      "col": 226,
+      "angle_rad": 4.4375,
+      "time_sec": 18.3424,
+      "strength": 0.026
+    },
+    {
+      "tooth": 0,
+      "col": 227,
+      "angle_rad": 4.45713,
+      "time_sec": 18.4235,
+      "strength": 0.064
+    },
+    {
+      "tooth": 1,
+      "col": 227,
+      "angle_rad": 4.45713,
+      "time_sec": 18.4235,
+      "strength": 0.143
+    },
+    {
+      "tooth": 3,
+      "col": 227,
+      "angle_rad": 4.45713,
+      "time_sec": 18.4235,
+      "strength": 0.053
+    },
+    {
+      "tooth": 4,
+      "col": 227,
+      "angle_rad": 4.45713,
+      "time_sec": 18.4235,
+      "strength": 0.059
+    },
+    {
+      "tooth": 0,
+      "col": 232,
+      "angle_rad": 4.55531,
+      "time_sec": 18.8294,
+      "strength": 0.037
+    },
+    {
+      "tooth": 1,
+      "col": 233,
+      "angle_rad": 4.57494,
+      "time_sec": 18.9105,
+      "strength": 0.153
+    },
+    {
+      "tooth": 2,
+      "col": 233,
+      "angle_rad": 4.57494,
+      "time_sec": 18.9105,
+      "strength": 0.111
+    },
+    {
+      "tooth": 0,
+      "col": 236,
+      "angle_rad": 4.63385,
+      "time_sec": 19.154,
+      "strength": 0.05
+    },
+    {
+      "tooth": 2,
+      "col": 238,
+      "angle_rad": 4.67312,
+      "time_sec": 19.3163,
+      "strength": 0.053
+    },
+    {
+      "tooth": 1,
+      "col": 239,
+      "angle_rad": 4.69275,
+      "time_sec": 19.3975,
+      "strength": 0.051
+    },
+    {
+      "tooth": 0,
+      "col": 242,
+      "angle_rad": 4.75166,
+      "time_sec": 19.641,
+      "strength": 0.028
+    },
+    {
+      "tooth": 2,
+      "col": 242,
+      "angle_rad": 4.75166,
+      "time_sec": 19.641,
+      "strength": 0.027
+    },
+    {
+      "tooth": 3,
+      "col": 302,
+      "angle_rad": 5.92976,
+      "time_sec": 24.5106,
+      "strength": 0.041
+    },
+    {
+      "tooth": 5,
+      "col": 302,
+      "angle_rad": 5.92976,
+      "time_sec": 24.5106,
+      "strength": 0.091
+    },
+    {
+      "tooth": 6,
+      "col": 302,
+      "angle_rad": 5.92976,
+      "time_sec": 24.5106,
+      "strength": 0.152
+    },
+    {
+      "tooth": 7,
+      "col": 302,
+      "angle_rad": 5.92976,
+      "time_sec": 24.5106,
+      "strength": 0.062
+    },
+    {
+      "tooth": 8,
+      "col": 303,
+      "angle_rad": 5.94939,
+      "time_sec": 24.5918,
+      "strength": 0.09
+    },
+    {
+      "tooth": 4,
+      "col": 307,
+      "angle_rad": 6.02793,
+      "time_sec": 24.9164,
+      "strength": 0.029
+    },
+    {
+      "tooth": 6,
+      "col": 307,
+      "angle_rad": 6.02793,
+      "time_sec": 24.9164,
+      "strength": 0.041
+    },
+    {
+      "tooth": 8,
+      "col": 307,
+      "angle_rad": 6.02793,
+      "time_sec": 24.9164,
+      "strength": 0.038
+    },
+    {
+      "tooth": 3,
+      "col": 311,
+      "angle_rad": 6.10647,
+      "time_sec": 25.2411,
+      "strength": 0.042
+    },
+    {
+      "tooth": 4,
+      "col": 311,
+      "angle_rad": 6.10647,
+      "time_sec": 25.2411,
+      "strength": 0.042
+    },
+    {
+      "tooth": 6,
+      "col": 311,
+      "angle_rad": 6.10647,
+      "time_sec": 25.2411,
+      "strength": 0.05
+    },
+    {
+      "tooth": 8,
+      "col": 311,
+      "angle_rad": 6.10647,
+      "time_sec": 25.2411,
+      "strength": 0.081
+    },
+    {
+      "tooth": 4,
+      "col": 315,
+      "angle_rad": 6.18501,
+      "time_sec": 25.5657,
+      "strength": 0.081
+    },
+    {
+      "tooth": 5,
+      "col": 315,
+      "angle_rad": 6.18501,
+      "time_sec": 25.5657,
+      "strength": 0.131
+    },
+    {
+      "tooth": 6,
+      "col": 315,
+      "angle_rad": 6.18501,
+      "time_sec": 25.5657,
+      "strength": 0.222
+    },
+    {
+      "tooth": 7,
+      "col": 315,
+      "angle_rad": 6.18501,
+      "time_sec": 25.5657,
+      "strength": 0.114
+    },
+    {
+      "tooth": 8,
+      "col": 316,
+      "angle_rad": 6.20465,
+      "time_sec": 25.6469,
+      "strength": 0.159
+    }
+  ]
+}

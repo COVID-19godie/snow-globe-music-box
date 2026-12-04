@@ -1,0 +1,46 @@
+[
+  {
+    "id": "winter_bell",
+    "title": "冬夜八音盒",
+    "subtitle": "Snow Within Snow · 30-Note Cylinder",
+    "duration": 25.972,
+    "bpm": 147.7,
+    "pin_count": 210,
+    "audio_url": "audio/winter_bell.m4a",
+    "glb_url": "models/movement_winter_bell.glb",
+    "json_url": "movements/winter_bell_movement.json"
+  },
+  {
+    "id": "moonlight_waltz",
+    "title": "星河圆舞曲",
+    "subtitle": "Moonlight Waltz · 30-Note Cylinder",
+    "duration": 25.972,
+    "bpm": 112.3,
+    "pin_count": 210,
+    "audio_url": "audio/moonlight_waltz.m4a",
+    "glb_url": "models/movement_moonlight_waltz.glb",
+    "json_url": "movements/moonlight_waltz_movement.json"
+  },
+  {
+    "id": "cabin_lullaby",
+    "title": "暖炉摇篮曲",
+    "subtitle": "Cabin Lullaby · 30-Note Cylinder",
+    "duration": 19.981,
+    "bpm": 63.0,
+    "pin_count": 210,
+    "audio_url": "audio/cabin_lullaby.m4a",
+    "glb_url": "models/movement_cabin_lullaby.glb",
+    "json_url": "movements/cabin_lullaby_movement.json"
+  },
+  {
+    "id": "starlight_chime",
+    "title": "极光风铃",
+    "subtitle": "Starlight Chime · 30-Note Cylinder",
+    "duration": 19.981,
+    "bpm": 152.0,
+    "pin_count": 210,
+    "audio_url": "audio/starlight_chime.m4a",
+    "glb_url": "models/movement_starlight_chime.glb",
+    "json_url": "movements/starlight_chime_movement.json"
+  }
+]
